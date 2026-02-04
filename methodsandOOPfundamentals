@@ -1,0 +1,40 @@
+public class Main {
+
+    static class Student {
+        private String name;
+        private int age;
+        private double grade;
+
+        public void setDetails(String n, int a, double g) {
+            name = n;
+            age = a;
+            grade = g;
+        }
+
+        public String getName() {
+            return name;
+        }
+
+        public boolean isPassed() {
+            return grade >= 75;
+        }
+
+        public void displayInfo() {
+            System.out.println("Student Name: " + name);
+            System.out.println("Age: " + age);
+            System.out.println("Grade: " + grade);
+            System.out.println("Status: " + (isPassed() ? "Passed" : "Failed"));
+        }
+    }
+
+    // Main method
+    public static void main(String[] args) {
+        Student student = new Student();
+
+        student.setDetails("Juan Dela Cruz", 18, 85.5);
+
+        System.out.println("Name (getter): " + student.getName());
+        System.out.println();
+        student.displayInfo();
+    }
+}
